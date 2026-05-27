@@ -1,0 +1,11 @@
+{
+  "volc_api_key": "ark-1ad7a265-6c2c-4bd6-aa55-07a15aa5c665-8bf3f",
+  "text_model": "doubao-seed-2-0-lite-260428",
+  "image_model": "doubao-seedream-5-0-260128",
+  "output_dir": "G:/python_file/ai_manju5.27",
+  "template_image": "G:/python_file/ai_manju5.27/0f7999d3b5d3d98ffdb1b39ef5670fbd.jpg",
+  "upload_interval_min": 10,
+  "upload_as_draft": false,
+  "image_target_width": 816,
+  "image_target_height": 1086
+}
